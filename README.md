@@ -150,3 +150,25 @@ MIT License
 - [1623, 1624] Dual Interior Point Methods
 - [1645] Path-Following Methods
 - [1522] Integer Programming
+
+## Project Summary / Tracking
+
+An online summary and tracker for this project is available here:
+
+https://docs.google.com/spreadsheets/d/1KoRvEzZNBKlGrbbz5BnxFKAkKGprH4693D0e-W9BJu0/edit?gid=0#gid=0
+
+## Problem Statement
+
+The formal problem statement used for this project is included in the repository:
+The formal problem statement PDF is included at:
+
+`docs/problem_statement.pdf`
+
+Open that PDF to read the full problem description and objectives.
+
+## Notes
+
+The numerical methods examples live in Jupyter notebooks under
+`src/numerical_methods/` (or `numerical_methods/` when the package is
+installed). See the notebooks for runnable examples and visualization of
+each method.
